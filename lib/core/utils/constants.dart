@@ -1,0 +1,1 @@
+const String kBaseUrl = "https://6a220a11b1d0aaf32b501b92.mockapi.io";
